@@ -3,6 +3,11 @@ How to add news: newest first; start each item with "## date | heading".
 Write the body in Markdown below the heading. This note is not shown.
 -->
 
+## 2026-12-14 | Now available as a web page (prototype)
+
+CamtrapDP Studio is now available as a web page. There is nothing to install; it runs in your web browser.
+This is a prototype, so screens and steps may change. Please send bug reports and feedback to [GitHub Issues](https://github.com/KanaTerayama/camtrapdp-studio/issues) (in Japanese or English).
+
 ## 2026-12-09 | Excel files can now be loaded (development version)
 
 Besides CSV, Excel files (.xlsx, .xls) can now be loaded. If a workbook has several sheets, you can choose the sheet. Date and time cells are converted automatically.

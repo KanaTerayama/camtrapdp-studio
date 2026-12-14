@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.613 --> 00:00:03.831
+First check the Camtrap DP version, the time zone and the separator for joined columns
+
+2
+00:00:03.831 --> 00:00:06.956
+For each table, choose which column to use for each Camtrap DP field
+
+3
+00:00:06.956 --> 00:00:10.831
+Choose a column under "Column(s)"; fields marked "required" must be set
+
+4
+00:00:10.831 --> 00:00:14.081
+A date-time can also be given as a date column and a time column
+
+5
+00:00:14.081 --> 00:00:17.878
+Press "Convert this table"
+
+6
+00:00:17.878 --> 00:00:23.894
+The first 5 rows of the result are shown; read any warnings
+
+7
+00:00:23.894 --> 00:00:28.816
+Map the media table the same way; choose a constant from the list when it is the same for all rows
+
+8
+00:00:28.816 --> 00:00:36.675
+The media type can be taken from the file extension automatically
+
+9
+00:00:36.675 --> 00:00:42.488
+For the observations, choose genus and species epithet for scientificName, higher rank first
+
+10
+00:00:42.488 --> 00:00:46.628
+When all three tables are converted, the "Next" button appears

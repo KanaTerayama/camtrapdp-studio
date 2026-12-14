@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:01.550 --> 00:00:04.065
+Finally, build the data package and check it
+
+2
+00:00:04.065 --> 00:00:07.440
+Press "Check"
+
+3
+00:00:07.440 --> 00:00:10.956
+Any issues are listed; fix errors in the step concerned
+
+4
+00:00:10.956 --> 00:00:13.565
+With no errors, press "Save as zip"
+
+5
+00:00:13.565 --> 00:00:17.284
+The zip holds datapackage.json and the three CSV files (UTF-8)

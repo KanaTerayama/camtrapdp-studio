@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:01.815 --> 00:00:05.862
+Enter information about the whole data package (metadata)
+
+2
+00:00:05.862 --> 00:00:09.378
+Enter the project title, sampling design and so on
+
+3
+00:00:09.378 --> 00:00:14.300
+Enter contributor names and organizations in Latin letters; Japanese blocks saving
+
+4
+00:00:14.300 --> 00:00:16.815
+The warning disappears once the name is in Latin letters
+
+5
+00:00:16.815 --> 00:00:21.050
+Many contributors can be imported from a CSV or Excel file
+
+6
+00:00:21.050 --> 00:00:24.378
+"Status" on the right shows which required items are filled in
+
+7
+00:00:24.378 --> 00:00:28.331
+When the required items are in, the "Next" button appears

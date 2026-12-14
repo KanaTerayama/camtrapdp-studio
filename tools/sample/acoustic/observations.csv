@@ -1,0 +1,7 @@
+"institutionCode","collectionCode","obsID","eventID","deploymentID","locationID","date","time","filename","duration","object","class","genus","species","individualCount","frequencyLow","frequencyHigh","eventStart","eventEnd"
+"NIES","ACO","o0001","e1","AC01","L01","2026-06-12","06:00:00","AM1_20260612_060000.wav",60,"animal","Aves","Strix","uralensis",NA,300,900,"2026-06-12 06:00:05","2026-06-12 06:00:09"
+"NIES","ACO","o0002","e1","AC01","L01","2026-06-12","06:00:00","AM1_20260612_060000.wav",60,"animal","Aves","Cuculus","canorus",NA,500,900,"2026-06-12 06:00:12","2026-06-12 06:00:18"
+"NIES","ACO","o0003","e2","AC01","L01","2026-06-12","06:30:00","AM1_20260612_063000.wav",60,"animal","Aves","Strix","uralensis",NA,300,900,"2026-06-12 06:30:10","2026-06-12 06:30:14"
+"NIES","ACO","o0004","e3","AC01","L01","2026-06-13","06:00:00","AM1_20260613_060000.wav",60,"none",NA,NA,NA,NA,NA,NA,"2026-06-13 06:00:00","2026-06-13 06:00:04"
+"NIES","ACO","o0005","e4","AC02","L02","2026-06-13","06:00:00","AM2_20260613_060000.wav",60,"animal","Aves","Cuculus","canorus",NA,500,900,"2026-06-13 06:00:08","2026-06-13 06:00:12"
+"NIES","ACO","o0006","e4","AC02","L02","2026-06-13","06:00:00","AM2_20260613_060000.wav",60,"animal","Aves","Corvus","macrorhynchos",NA,500,2500,"2026-06-13 06:00:20","2026-06-13 06:00:25"

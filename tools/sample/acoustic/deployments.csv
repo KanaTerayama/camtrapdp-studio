@@ -1,0 +1,3 @@
+"deploymentID","longitude","latitude","locationID","startDate","startTime","endDate","endTime","deviceID","deviceModel","samplingFrequency","bitDepth","channels","setupBy"
+"AC01",138.93981,34.94384,"L01","2026-06-12","06:00:00","2026-06-20","06:00:00","AM1","AudioMoth 1.2.0",48000,16,1,"Jane Doe"
+"AC02",138.95,34.92678,"L02","2026-06-13","06:00:00","2026-06-21","06:00:00","AM2","AudioMoth 1.2.0",48000,16,1,"Jane Doe"

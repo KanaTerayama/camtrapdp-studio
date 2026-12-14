@@ -1,0 +1,37 @@
+WEBVTT
+
+1
+00:00:00.612 --> 00:00:03.440
+The app is ready when the green message appears
+
+2
+00:00:03.440 --> 00:00:07.175
+Choose the deployments file (CSV or Excel)
+
+3
+00:00:07.175 --> 00:00:11.237
+Choose the observations file
+
+4
+00:00:11.237 --> 00:00:16.206
+Choose the media file, or tick the box if the observations file holds the media
+
+5
+00:00:16.206 --> 00:00:19.331
+Once a file is read, its bar turns green and shows the number of rows
+
+6
+00:00:19.331 --> 00:00:23.175
+The locations appear on the map, with the number of rows of each table
+
+7
+00:00:23.175 --> 00:00:27.565
+The table below shows the first 10 rows of each file
+
+8
+00:00:27.565 --> 00:00:33.596
+Switch between Japanese and English at the top right; your input is kept
+
+9
+00:00:33.596 --> 00:00:39.018
+Finished steps get ☑ on their tab; "Next" takes you to the next step

@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:01.550 --> 00:00:04.878
+The scientific names are matched against the GBIF taxonomy; only the names are sent
+
+2
+00:00:04.878 --> 00:00:08.534
+One row per name; if you only have a common name, enter the scientific name here
+
+3
+00:00:08.534 --> 00:00:17.269
+Press "Match with GBIF"
+
+4
+00:00:17.269 --> 00:00:20.472
+The matched taxon is shown with class, order and family, linked to GBIF
+
+5
+00:00:20.472 --> 00:00:24.394
+Suggestions appear for names not found, and for synonyms an offer to use the GBIF name
+
+6
+00:00:24.394 --> 00:00:28.331
+When every name has been matched, the "Next" button appears

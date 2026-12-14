@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use CamtrapDP Studio, please cite it and its conversion engine R2camtrapdp, with the versions you used."
+type: software
+title: "CamtrapDP Studio"
+abstract: "A web application that converts camera-trap and acoustic survey data to Camtrap DP in the web browser."
+authors:
+  - family-names: Terayama
+    given-names: Kana
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/KanaTerayama/camtrapdp-studio"
+keywords:
+  - Camtrap DP
+  - camera trap
+  - bioacoustics
+  - biodiversity data
+references:
+  - type: software
+    title: "R2camtrapdp: Convert Camera Trap Dataset to 'Camtrap DP'"
+    authors:
+      - family-names: Terayama
+        given-names: Kana
+      - family-names: Fukasawa
+        given-names: Keita
+    version: 2.1.0
+    year: 2026
+    license: MIT
+    repository-code: "https://github.com/kfukasawa37/R2camtrapdp"

@@ -1,4 +1,4 @@
-# CamtrapDP Studio (working name): a browser front end for R2camtrapdp.
+# CamtrapDP Studio: a browser front end for R2camtrapdp.
 # Runs in the browser with webR / shinylive, and in desktop R with shiny::runApp("app").
 
 library(shiny)

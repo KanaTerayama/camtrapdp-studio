@@ -6,7 +6,7 @@ Write the body in Markdown below the heading. This note is not shown.
 ## 2026-12-09 | Excel files can now be loaded (development version)
 
 Besides CSV, Excel files (.xlsx, .xls) can now be loaded. If a workbook has several sheets, you can choose the sheet. Date and time cells are converted automatically.
-If the media information is in the observations file, tick "Use the observations file" so that you do not need to load the same file twice.
+If the media information is in the observations file, tick "This file also holds the media information" under the observations file so that you do not need to load the same file twice.
 
 ## 2026-12-08 | Field explanations in column mapping (development version)
 

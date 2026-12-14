@@ -1,4 +1,4 @@
-# CamtrapDP Studio（仮称）
+# CamtrapDP Studio
 
 [English](README.md)
 
